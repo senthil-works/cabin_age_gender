@@ -1,6 +1,6 @@
 # Cabin Age/Gender Baseline (Image-Only)
 
-This project is the **image-only baseline** for in-cabin occupant age/gender estimation from NIR-style facial images. Temporal aggregation, tracking and automotive-SoC optimization are intentionally out of scope for now.
+This project is the **image-only baseline** for in-cabin occupant age/gender estimation from NIR-style facial images. Temporal aggregation, tracking and automotive-SoC optimization are intentionally out of scope for now. The solution uses MobileNet backbone with two heads for age and gender estimation. For age estimation, we are binning age ranges to 10 bins and uses **Deep Label Distributed Learning** loss function. Please refer [DLDL v2 paper](https://ijcai.org/proceedings/2018/0099.pdf) and [webpage] (https://csgaobb.github.io/Projects/DLDL-v2.html) for more information. 
 
 ## Dataset size and source
 
