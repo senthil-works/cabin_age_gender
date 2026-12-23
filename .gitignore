@@ -1,0 +1,5 @@
+data/raw/*
+data/utk_cache/*
+data/utk_images/*
+outputs/*
+results/*

@@ -1,0 +1,37 @@
+seed: 42
+data:
+  train_manifest: data/utk_manifest_train.csv
+  valid_manifest: data/utk_manifest_valid.csv
+  image_size: 224
+  batch_size: 64
+  num_workers: 0
+  synthetic_nir: true
+  cache_dir: data/utk_cache
+  age_soft_sigma_years: 3.0
+model:
+  arch: mobilenet_v3_small
+  pretrained: true
+  dropout: 0.2
+  num_age_classes: 10
+  num_gender_classes: 2
+train:
+  epochs: 25
+  lr: 0.0001
+  weight_decay: 0.01
+  focal_gamma: 2.0
+  age_regression_weight: 0.05
+  gender_label_smoothing: 0.0
+  class_weights: true
+  output_dir: outputs/baseline
+  log_interval: 20
+  checkpoint_threshold: 0.0
+  early_stopping:
+    enabled: true
+    monitor: age_expected_mae
+    mode: min
+    patience: 5
+    min_delta: 0.0001
+    restore_best_weights: true
+evaluation:
+  confidence_thresholds: [0.0]
+  default_threshold: 0.0
