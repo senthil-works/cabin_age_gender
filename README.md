@@ -164,7 +164,6 @@ The valid split is stratified by age bin and gender. Target counts:
 - valid: 2,371
 - valid age-bin/gender distribution is approximately 10% per group.
 
-Note: Existing `outputs/baseline/best.pt`, `last.pt`, and metrics files are from the earlier 5-bin, 5-epoch DLDL + focal-loss run. They are incompatible with the new 10-bin age head; running training with the updated config overwrites them with the 25-epoch, 10-bin DLDL + auxiliary expected-age regression run.
 
 ## Training curves and early stopping
 
