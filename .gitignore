@@ -3,3 +3,4 @@ data/utk_cache/*
 data/utk_images/*
 outputs/*
 results/*
+*/__pycache__/

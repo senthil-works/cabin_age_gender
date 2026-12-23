@@ -4,7 +4,7 @@ This project is the **image-only baseline** for in-cabin occupant age/gender est
 
 ## Dataset size and source
 
-We switched from the smaller `deedax/UTK-Face-Revised` subset (8,469 images) to the **full UTKFace dataset**:
+We are using  **UTKFace dataset** dataset for training age/gender estimation training:
 
 - HuggingFace: https://huggingface.co/datasets/nu-delta/utkface
 - Full dataset: **23,705 images**, each 200×200 RGB, with labels:
@@ -13,7 +13,6 @@ We switched from the smaller `deedax/UTK-Face-Revised` subset (8,469 images) to 
   - **train: 21,334**
   - **valid: 2,371**
   - total: **23,705**
-- The old `deedax` dataset files and extracted images/cache were deleted.
 
 Local artifacts:
 
@@ -92,7 +91,7 @@ cabin_age_gender/
 Run from the project root:
 
 ```bash
-cd /home/demo2/cabin_age_gender
+cd /home/usrname/cabin_age_gender
 
 # 1. Download full UTKFace parquet files (~1 GB) if not already present
 bash scripts/download_utk.sh
